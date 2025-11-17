@@ -1,0 +1,31 @@
+{
+  "name": "codex-mcp-server",
+  "version": "1.0.0",
+  "description": "Codex-friendly MCP connector for the Caido Ebka plugin",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "caido-codex-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js"
+  },
+  "files": ["build"],
+  "keywords": [
+    "mcp",
+    "codex",
+    "caido",
+    "ebka"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.2",
+    "axios": "^1.6.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "typescript": "^5.9.2"
+  }
+}
